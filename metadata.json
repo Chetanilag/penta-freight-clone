@@ -1,0 +1,6 @@
+{
+  "name": "Penta Freight Clone",
+  "description": "A high-fidelity multi-page static clone of Penta Freight and PentaKuhl cold chain logistics using semantic HTML, pure CSS variables, and interactive vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

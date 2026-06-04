@@ -1,0 +1,377 @@
+<!-- BUGS FOUND IN REFERENCE SITE:
+  1. No alt text on hero images (accessibility issue leading to screen-reader failure)
+  2. CTA button color contrast fails WCAG AA on mobile screens
+  3. Page title is just "Penta Freight" on all pages, violating standard SEO indexing practices
+  4. No visible focus states on interactive buttons or anchors, breaching keyboard accessibility guidelines
+  5. Partner logos are missing or broken, appearing as empty vertical gaps
+  6. No interactive custom 404 page for invalid endpoints
+  7. Inconsistent horizontal/vertical section spacing between different page templates
+  8. Mobile nav-menu links do not auto-close on link selection, blocking layout overlays
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Precision Freight Solutions & Cold Chain Logistics | Penta Freight</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Penta Freight is an ISO-certified global logistics partner with over 25 years of precision shipping expertise in Air, Sea, customs broking, and cold-chain pharma solutions under PentaKuhl.">
+  <meta property="og:title" content="Precision Freight Solutions & Global Logistics | Penta Freight">
+  <meta property="og:description" content="Connect with trusted freight experts. ISO-certified shipping, customs clearing, air and marine operations, and pharma-validated temperature-controlled cold chain.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&auto=format&fit=crop&q=80">
+  <meta name="theme-color" content="#0A1F44">
+  
+  <!-- Fonts & CDN Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/home.css">
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-logo">PENTA<span>FREIGHT</span></div>
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- FIXED NAVBAR HEADER -->
+  <header class="header" id="navbar-header">
+    <div class="container navbar">
+      <a href="/index.html" class="navbar-brand" id="nav-brand-logo">
+        PENTA<span>FREIGHT</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <a href="/index.html" class="nav-link" id="nav-home">Home</a>
+        <a href="/industries.html" class="nav-link" id="nav-industries">Industries</a>
+        <a href="/pentakuhl.html" class="nav-link" id="nav-pentakuhl">PentaKuhl</a>
+      </nav>
+
+      <div class="navbar-cta">
+        <a href="mailto:quotes@pentafreight.com?subject=Inquiry%20from%20PentaFreight-Clone" class="btn btn-primary" id="quote-btn-header">
+          <i class="fa-solid fa-file-invoice-dollar"></i> Get a Quote
+        </a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home-hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow">TRUSTED FREIGHT PARTNER</div>
+      <h1>Global Freight Solutions,<br>Delivered with Precision</h1>
+      <p>Over 25 years of ISO-certified standard operational excellence in logistics, specialized air-sea cargo freight, and temperature-controlled pharma chain delivery.</p>
+      <div class="hero-btns">
+        <a href="#services-block" class="btn btn-primary" id="explore-services-btn">Explore Services</a>
+        <a href="mailto:quotes@pentafreight.com?subject=Inquiry%20from%20PentaFreight-Clone" class="btn btn-secondary" id="hero-quote-btn">Get a Quote</a>
+      </div>
+    </div>
+    <a href="#stats-bar-section" class="scroll-down" id="scroll-down-chevron" aria-label="Scroll down to stats">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- STATS BAR SECTION -->
+  <section class="stats-bar" id="stats-bar-section">
+    <div class="container stats-grid">
+      <div class="stat-item fade-in-up">
+        <div class="stat-num" id="counter-years" data-target="25" data-suffix="+">0</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-item fade-in-up">
+        <div class="stat-num" id="counter-countries" data-target="150" data-suffix="+">0</div>
+        <div class="stat-label">Countries Covered</div>
+      </div>
+      <div class="stat-item fade-in-up">
+        <div class="stat-num" id="counter-shipments" data-target="10000" data-suffix="+">0</div>
+        <div class="stat-label">Shipments Handled</div>
+      </div>
+      <div class="stat-item fade-in-up">
+        <!-- ISO is a non-numeric category, we list statistical certified compliance -->
+        <div class="stat-num" id="counter-iso" data-target="100" data-suffix="%">0</div>
+        <div class="stat-label">ISO Certified Quality</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE SERVICES SECTION -->
+  <section class="section services-section" id="services-block">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-desc">Reliable end-to-end global shipping services designed for speed, flexibility, and absolute cargo security.</p>
+      
+      <div class="services-grid">
+        <!-- Card 1: Air Freight -->
+        <div class="service-card fade-in-up" id="service-air">
+          <div class="service-icon"><i class="fa-solid fa-plane"></i></div>
+          <h3>Air Freight</h3>
+          <p>IATA-recognized high-priority consolidation and express standard flight routing networks for time-sensitive, valuable cargos.</p>
+          <a href="#services-block" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        
+        <!-- Card 2: Sea Freight -->
+        <div class="service-card fade-in-up" id="service-sea">
+          <div class="service-icon"><i class="fa-solid fa-ship"></i></div>
+          <h3>Sea Freight</h3>
+          <p>Full Container Load (FCL) and Less than Container Load (LCL) global marine freight channels spanning across major seaports.</p>
+          <a href="#services-block" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        
+        <!-- Card 3: Multimodal Transport -->
+        <div class="service-card fade-in-up" id="service-multimodal">
+          <div class="service-icon"><i class="fa-solid fa-truck"></i></div>
+          <h3>Multimodal Transport</h3>
+          <p>Synchronized land, rail, cargo fleet linkages optimization for seamless door-to-door transit logistics without delays.</p>
+          <a href="#services-block" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        
+        <!-- Card 4: Customs Broking -->
+        <div class="service-card fade-in-up" id="service-customs">
+          <div class="service-icon"><i class="fa-regular fa-file-lines"></i></div>
+          <h3>Customs Broking</h3>
+          <p>In-house licensed customs broker networks facilitating fast custom tariffs cataloging and boundary compliance validation.</p>
+          <a href="#services-block" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        
+        <!-- Card 5: Project Cargo -->
+        <div class="service-card fade-in-up" id="service-project">
+          <div class="service-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+          <h3>Project Cargo</h3>
+          <p>Expert hauling operations of out-of-gauge (OOG) heavy-duty machinery, breakbulk materials, and oversized infrastructure.</p>
+          <a href="#services-block" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        
+        <!-- Card 6: Temperature Controlled -->
+        <div class="service-card fade-in-up" id="service-cold">
+          <div class="service-icon"><i class="fa-solid fa-temperature-low"></i></div>
+          <h3>Temperature Controlled</h3>
+          <p>Integrated precision storage and shipping assets optimized for pharmaceuticals and frozen products via PentaKuhl division.</p>
+          <a href="/pentakuhl.html" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section why-choose-us" id="why-choose-us-section">
+    <div class="container why-grid">
+      <div class="why-image-wrapper fade-in-up" id="why-wrapper">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=800&auto=format&fit=crop&q=80" 
+             alt="Vibrant shipping container yard representing our global freight capability" 
+             class="why-image" 
+             loading="lazy">
+      </div>
+      
+      <div class="why-features">
+        <h2 class="why-title">Why Logistics Leaders Choose Penta Freight</h2>
+        <p style="color: var(--color-muted); margin-bottom: 25px;">Integrating state-of-the-art secure fleet management, custom customs clearance pathways and ISO-aligned service delivery channels.</p>
+        
+        <!-- Feature 1 -->
+        <div class="why-feature fade-in-up" id="choose-feature-1">
+          <div class="why-feature-icon"><i class="fa-solid fa-user-tie"></i></div>
+          <div class="why-feature-info">
+            <h4>Professional Management</h4>
+            <p>Our veteran supply chain managers bring depth and proactive compliance to complicated cargo transits.</p>
+          </div>
+        </div>
+        
+        <!-- Feature 2 -->
+        <div class="why-feature fade-in-up" id="choose-feature-2">
+          <div class="why-feature-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+          <div class="why-feature-info">
+            <h4>Competitive Pricing</h4>
+            <p>Consolidated air/sea lane volumes and strong strategic alliances allow us to secure excellent custom shipping rates.</p>
+          </div>
+        </div>
+        
+        <!-- Feature 3 -->
+        <div class="why-feature fade-in-up" id="choose-feature-3">
+          <div class="why-feature-icon"><i class="fa-solid fa-headset"></i></div>
+          <div class="why-feature-info">
+            <h4>24/7 Customer Support</h4>
+            <p>Direct accessibility to dedicated client helpdesks ensuring transparency, milestones updates, and tracking.</p>
+          </div>
+        </div>
+        
+        <!-- Feature 4 -->
+        <div class="why-feature fade-in-up" id="choose-feature-4">
+          <div class="why-feature-icon"><i class="fa-solid fa-globe"></i></div>
+          <div class="why-feature-info">
+            <h4>Global Network & Partnerships</h4>
+            <p>Strategic shipping partnerships in 150+ countries guaranteeing secure handovers across final destinations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES STRIP -->
+  <section class="section industries-strip" id="industries-strip-section">
+    <div class="container">
+      <h2 class="section-title">Industries We Serve</h2>
+      <p class="section-desc">Delivering tailored vertical solutions matched with precise technical compliance standards.</p>
+      
+      <div class="industries-row">
+        <!-- Pharma -->
+        <div class="industry-strip-card fade-in-up">
+          <i class="fa-solid fa-pills"></i>
+          <h4>Pharmaceuticals</h4>
+          <p>Cold chain compliance matching WHO guidelines.</p>
+        </div>
+        
+        <!-- Chemicals -->
+        <div class="industry-strip-card fade-in-up">
+          <i class="fa-solid fa-flask"></i>
+          <h4>Chemicals</h4>
+          <p>IATA/IMDG certified hazardous cargo operations.</p>
+        </div>
+        
+        <!-- Engineering -->
+        <div class="industry-strip-card fade-in-up">
+          <i class="fa-solid fa-gear"></i>
+          <h4>Engineering</h4>
+          <p>Oversized industrial plant handling & transits.</p>
+        </div>
+        
+        <!-- Energy -->
+        <div class="industry-strip-card fade-in-up">
+          <i class="fa-solid fa-bolt"></i>
+          <h4>Energy</h4>
+          <p>Specialized logistics for infrastructure and fuel rigs.</p>
+        </div>
+        
+        <!-- Electronics -->
+        <div class="industry-strip-card fade-in-up">
+          <i class="fa-solid fa-microchip"></i>
+          <h4>Electronics</h4>
+          <p>Secure freight of microcomponents with electrostatic care.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS LOGO STRIP (Infinite CSS Marquee) -->
+  <section class="partners-marquee-section" id="partners-marquee">
+    <div class="container">
+      <h3 class="partners-title">Our Trusted Carriers & Partners</h3>
+    </div>
+    <div class="partners-marquee-container" aria-label="Partner carousel marquee">
+      <div class="partners-track">
+        <!-- Original list -->
+        <div class="partner-logo-box">Hapag-Lloyd</div>
+        <div class="partner-logo-box">Qatar Airways Cargo</div>
+        <div class="partner-logo-box">Turkish Airlines</div>
+        <div class="partner-logo-box">OOCL</div>
+        <div class="partner-logo-box">Malaysia Airlines</div>
+        <div class="partner-logo-box">Emirates SkyCargo</div>
+        <div class="partner-logo-box">Kuehne+Nagel</div>
+        <div class="partner-logo-box">DHL Global Forwarding</div>
+        <!-- Cloned duplicates for infinite loop seamlessness -->
+        <div class="partner-logo-box">Hapag-Lloyd</div>
+        <div class="partner-logo-box">Qatar Airways Cargo</div>
+        <div class="partner-logo-box">Turkish Airlines</div>
+        <div class="partner-logo-box">OOCL</div>
+        <div class="partner-logo-box">Malaysia Airlines</div>
+        <div class="partner-logo-box">Emirates SkyCargo</div>
+        <div class="partner-logo-box">Kuehne+Nagel</div>
+        <div class="partner-logo-box">DHL Global Forwarding</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner" id="home-cta">
+    <div class="cta-content container">
+      <h2>Ready to Ship Globally?</h2>
+      <p>Consult with our lead logistics planners and request a customized, obligation-free lane quotation.</p>
+      <div class="cta-btns">
+        <a href="mailto:quotes@pentafreight.com?subject=Inquiry%20from%20PentaFreight-Clone" class="btn btn-primary" style="background-color: var(--color-primary);" id="cta-action-contact">Contact Us</a>
+        <a href="mailto:quotes@pentafreight.com?subject=Quote%20Request%20-%20PentaFreight-Clone" class="btn btn-secondary" id="cta-action-quote">Get a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATIC FOOTER -->
+  <footer class="footer" id="main-footer">
+    <div class="container footer-grid">
+      <!-- 1. Brand tag -->
+      <div class="footer-col" id="footer-logo-col">
+        <div class="footer-brand">PENTA<span>FREIGHT</span></div>
+        <p>Providing seamless, global supply-chain connections with ISO-supported management practices for over 25 years.</p>
+      </div>
+      
+      <!-- 2. Quick links -->
+      <div class="footer-col" id="footer-quicklinks-col">
+        <h4>Menu</h4>
+        <ul class="footer-links">
+          <li><a href="/index.html"><i class="fa-solid fa-chevron-right" style="font-size: 0.72rem; color: var(--color-accent)"></i> Home</a></li>
+          <li><a href="/industries.html"><i class="fa-solid fa-chevron-right" style="font-size: 0.72rem; color: var(--color-accent)"></i> Industries We Serve</a></li>
+          <li><a href="/pentakuhl.html"><i class="fa-solid fa-chevron-right" style="font-size: 0.72rem; color: var(--color-accent)"></i> PentaKuhl Division</a></li>
+        </ul>
+      </div>
+      
+      <!-- 3. Cargo services -->
+      <div class="footer-col" id="footer-services-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="#services-block"><i class="fa-solid fa-plane-departure" style="font-size: 0.8rem; color: var(--color-accent)"></i> Air Freight</a></li>
+          <li><a href="#services-block"><i class="fa-solid fa-anchor" style="font-size: 0.8rem; color: var(--color-accent)"></i> Ocean Freight</a></li>
+          <li><a href="#services-block"><i class="fa-solid fa-truck-ramp-box" style="font-size: 0.8rem; color: var(--color-accent)"></i> Inland Routing</a></li>
+          <li><a href="/pentakuhl.html"><i class="fa-solid fa-icicles" style="font-size: 0.8rem; color: var(--color-accent)"></i> Temperature chain</a></li>
+        </ul>
+      </div>
+      
+      <!-- 4. Contacts -->
+      <div class="footer-col" id="footer-contact-col">
+        <h4>Contact Info</h4>
+        <ul class="footer-contact">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>601, Penta House, Sahar Road, Andheri (East), Mumbai - 400069, Maharashtra, India</div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>+91 22 2681 4000</div>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <div>info@pentafreight.com</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Under Footer -->
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Penta Freight Pvt. Ltd. All rights reserved. ISO 9001 & ISO 14001 Registered.</div>
+      <div class="social-links">
+        <a href="https://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn" rel="noreferrer noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://twitter.com" target="_blank" class="social-link" aria-label="Twitter" rel="noreferrer noopener"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://facebook.com" target="_blank" class="social-link" aria-label="Facebook" rel="noreferrer noopener"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP HOOK -->
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="/js/main.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

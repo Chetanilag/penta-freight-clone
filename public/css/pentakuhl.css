@@ -1,0 +1,446 @@
+/* 
+================================================================
+  PENTA FREIGHT CLONE - PENTAKUHL PAGE STYLE (pentakuhl.css)
+================================================================
+*/
+
+/* PENTAKUHL HERO SECTION */
+.kuhl-hero {
+  position: relative;
+  height: 500px;
+  width: 100vw;
+  background-image: linear-gradient(rgba(10, 31, 68, 0.72), rgba(10, 31, 68, 0.72)), 
+                    url('https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=1600&auto=format&fit=crop&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.kuhl-logo-treatment {
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  line-height: 1.1;
+  margin-bottom: 15px;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.kuhl-logo-treatment span {
+  color: #38bdf8; /* Icy Cyan/Blue Accent for cold chain */
+}
+
+.kuhl-tagline {
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  color: var(--color-white);
+  animation: fadeInUp 1s ease forwards;
+}
+
+.kuhl-subtagline {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+.kuhl-hero-btn {
+  animation: fadeInUp 1.4s ease forwards;
+}
+
+.kuhl-hero-btn .btn {
+  background-color: #38bdf8;
+  color: var(--color-primary);
+}
+
+.kuhl-hero-btn .btn:hover {
+  background-color: #0ea5e9;
+  color: var(--color-white);
+  box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
+}
+
+/* ABOUT PENTAKUHL Split Section */
+.kuhl-about {
+  background-color: var(--color-bg);
+}
+
+.kuhl-about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.kuhl-about-content h2 {
+  font-size: 1.85rem;
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.kuhl-about-content h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background-color: #38bdf8;
+}
+
+.kuhl-about-content p {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Stat chips for Cold Chain */
+.kuhl-chips {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.kuhl-chip {
+  background-color: var(--color-bg-light);
+  border: 1px solid #38bdf8;
+  border-radius: 50px;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.kuhl-chip i {
+  color: #38bdf8;
+  font-size: 0.9rem;
+}
+
+.kuhl-about-image-wrapper {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-hover);
+  height: 340px;
+}
+
+.kuhl-about-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.kuhl-about-grid:hover .kuhl-about-image {
+  transform: scale(1.05);
+}
+
+/* COLD CHAIN SERVICES GRID */
+.kuhl-services {
+  background-color: var(--color-bg-light);
+}
+
+.kuhl-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.kuhl-service-card {
+  background-color: var(--color-white);
+  border-radius: var(--radius);
+  padding: 24px 20px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid #E5E7EB;
+  border-left: 3px solid transparent;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.kuhl-service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  border-color: #38bdf8;
+  border-left-color: #38bdf8;
+}
+
+.kuhl-service-icon {
+  font-size: 1.8rem;
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.kuhl-service-card h3 {
+  font-size: 1.1rem;
+  color: var(--color-primary);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.kuhl-service-card p {
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+/* TEMPERATURE RANGES CARDS (Visual Tiles) */
+.temp-ranges-section {
+  background-color: var(--color-bg);
+}
+
+.temp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.temp-tile {
+  background-color: var(--color-bg-light);
+  border-radius: var(--radius);
+  padding: 24px 16px;
+  text-align: center;
+  transition: var(--transition);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-card);
+  border: 1px solid #E5E7EB;
+  border-bottom: 4px solid transparent;
+}
+
+/* Individual Temp Tile Color Accent Variations */
+/* 1. Ambient / CRT (Controlled Room Temp) */
+.temp-tile-ambient {
+  background-color: #fffaf0; /* Peach warm tint */
+  border-bottom-color: #fca5a5;
+}
+.temp-tile-ambient .temp-icon { color: #f87171; }
+.temp-tile-ambient:hover {
+  background-color: #fca5a5;
+  color: #7f1d1d;
+  box-shadow: 0 10px 25px rgba(252, 165, 165, 0.4);
+}
+
+/* 2. Refrigerated (+2 to +8) */
+.temp-tile-ref {
+  background-color: #f0fdf4; /* Pale green tint */
+  border-bottom-color: #86efac;
+}
+.temp-tile-ref .temp-icon { color: #4ade80; }
+.temp-tile-ref:hover {
+  background-color: #86efac;
+  color: #14532d;
+  box-shadow: 0 10px 25px rgba(134, 239, 172, 0.4);
+}
+
+/* 3. Frozen (-20) */
+.temp-tile-frozen {
+  background-color: #f0f9ff; /* Pale light blue */
+  border-bottom-color: #7dd3fc;
+}
+.temp-tile-frozen .temp-icon { color: #38bdf8; }
+.temp-tile-frozen:hover {
+  background-color: #7dd3fc;
+  color: #0c4a6e;
+  box-shadow: 0 10px 25px rgba(125, 211, 252, 0.4);
+}
+
+/* 4. Deep Frozen (-80) */
+.temp-tile-deep {
+  background-color: #f5f3ff; /* Deep pale indigo/purple */
+  border-bottom-color: #c084fc;
+}
+.temp-tile-deep .temp-icon { color: #a855f7; }
+.temp-tile-deep:hover {
+  background-color: #c084fc;
+  color: #4c1d95;
+  box-shadow: 0 10px 25px rgba(192, 132, 252, 0.4);
+}
+
+.temp-tile:hover .temp-num, 
+.temp-tile:hover .temp-label, 
+.temp-tile:hover .temp-icon {
+  color: inherit !important;
+}
+
+.temp-icon {
+  font-size: 1.85rem;
+  margin-bottom: 12px;
+  transition: var(--transition);
+}
+
+.temp-num {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 6px;
+  color: var(--color-primary);
+  transition: var(--transition);
+}
+
+.temp-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-muted);
+  transition: var(--transition);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* WHY PENTAKUHL Section */
+.kuhl-why {
+  background-color: var(--color-bg-light);
+}
+
+.kuhl-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.kuhl-why-col {
+  background-color: var(--color-white);
+  padding: 25px 20px;
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  border: 1px solid #E5E7EB;
+  transition: var(--transition);
+}
+
+.kuhl-why-col:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  border-color: #38bdf8;
+}
+
+.kuhl-why-circle {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4rem;
+  margin: 0 auto 15px auto;
+}
+
+.kuhl-why-col h3 {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  color: var(--color-primary);
+}
+
+.kuhl-why-col p {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* PENTAKUHL CTA SPECIAL STYLES (Ice Blue style) */
+.kuhl-cta {
+  background-color: #38bdf8;
+  color: var(--color-primary);
+  padding: 45px 24px;
+  text-align: center;
+  position: relative;
+}
+
+.kuhl-cta h2 {
+  color: var(--color-primary);
+  font-size: 1.85rem;
+  margin-bottom: 12px;
+  font-weight: 800;
+}
+
+.kuhl-cta p {
+  font-size: 0.95rem;
+  color: rgba(10,31,68,0.85);
+  margin-bottom: 25px;
+}
+
+.kuhl-cta .btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.kuhl-cta .btn-primary:hover {
+  background-color: #173b75;
+  color: var(--color-white);
+  box-shadow: 0 4px 15px rgba(10, 31, 68, 0.3);
+}
+
+/* RESPONSIVE COMPATIBILITY BREAKPOINTS */
+@media (max-width: 1024px) {
+  .kuhl-logo-treatment {
+    font-size: 3.25rem;
+  }
+  .kuhl-tagline {
+    font-size: 1.5rem;
+  }
+  .kuhl-about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .kuhl-about-image-wrapper {
+    height: 385px;
+  }
+  .kuhl-services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .temp-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .kuhl-why-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .kuhl-logo-treatment {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+  }
+  .kuhl-tagline {
+    font-size: 1.25rem;
+  }
+  .kuhl-subtagline {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+  }
+  .kuhl-about-image-wrapper {
+    height: 280px;
+  }
+  .kuhl-services-grid {
+    grid-template-columns: 1fr;
+  }
+  .temp-grid {
+    grid-template-columns: 1fr;
+  }
+  .kuhl-cta h2 {
+    font-size: 1.85rem;
+  }
+}
